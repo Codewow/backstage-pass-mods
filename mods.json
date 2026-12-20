@@ -25,6 +25,17 @@
       "tags": ["custom songs", "clone hero", "vocals", "gamepad"]
     },
     {
+      "id": "backstagepass.songbrowser",
+      "name": "Backstage Pass Song Browser",
+      "author": "Codewow",
+      "category": "songs",
+      "description": "Search the Chorus Encore chart database in game (F7) and download charts into your songs folder. Rate-limited and polite to the site; nothing personal is sent.",
+      "repo": "Codewow/backstage-pass-song-browser",
+      "license": "MIT",
+      "requires": ["backstagepass.modmanager", "backstagepass.songloader"],
+      "tags": ["custom songs", "downloads", "chorus encore"]
+    },
+    {
       "id": "backstagepass.charteditor",
       "name": "Backstage Pass Chart Editor",
       "author": "Codewow",

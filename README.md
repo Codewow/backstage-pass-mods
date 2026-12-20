@@ -29,6 +29,7 @@ charts.
 | Mod | Description | Author | Needs |
 |---|---|---|---|
 | [Backstage Pass (song loader)](https://github.com/Codewow/backstage-pass)<br>[download](https://github.com/Codewow/backstage-pass/releases/latest) | Play your own Clone Hero-format songs: guitar, bass, drums, keys, vocals and generated gamepad charts, with album art, lip sync and venue light shows. Custom songs stay offline. | Codewow | Backstage Pass Mod Manager |
+| [Backstage Pass Song Browser](https://github.com/Codewow/backstage-pass-song-browser)<br>[download](https://github.com/Codewow/backstage-pass-song-browser/releases/latest) | Search the Chorus Encore chart database in game (F7) and download charts into your songs folder. Rate-limited and polite to the site; nothing personal is sent. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
 
 ### Tools
 
