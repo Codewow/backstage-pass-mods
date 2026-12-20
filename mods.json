@@ -67,6 +67,39 @@
       "license": "MIT",
       "requires": ["backstagepass.modmanager"],
       "tags": ["practice", "speed", "training"]
+    },
+    {
+      "id": "backstagepass.worldtour",
+      "name": "Backstage Pass World Tour",
+      "author": "Codewow",
+      "category": "modes",
+      "description": "A world-tour career mode for your custom songs: pick a home country on the map, choose your band's characters and play setlists city by city, with fans, money, a crew, a rival band and gig events. Offline only, with its own save.",
+      "repo": "Codewow/backstage-pass-world-tour",
+      "license": "MIT",
+      "requires": ["backstagepass.modmanager", "backstagepass.songloader"],
+      "tags": ["career", "tour", "story", "custom songs"]
+    },
+    {
+      "id": "backstagepass.highwayfocus",
+      "name": "Backstage Pass Highway Focus",
+      "author": "Codewow",
+      "category": "visual",
+      "description": "Resize and move note highways on your own screen: make your own highway bigger and shrink online band members' highways. Visual only.",
+      "repo": "Codewow/backstage-pass-highway-focus",
+      "license": "MIT",
+      "requires": ["backstagepass.modmanager"],
+      "tags": ["highway", "layout", "online"]
+    },
+    {
+      "id": "backstagepass.quickfilters",
+      "name": "Backstage Pass Quick Filters",
+      "author": "Codewow",
+      "category": "tools",
+      "description": "Filter chips on the Quickplay song list that update it at once: custom/downloaded, recently added, part, difficulty, played, favourites, charter, text, decade and length.",
+      "repo": "Codewow/backstage-pass-quick-filters",
+      "license": "MIT",
+      "requires": ["backstagepass.modmanager"],
+      "tags": ["song list", "filters", "favourites"]
     }
   ]
 }

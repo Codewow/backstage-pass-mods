@@ -36,6 +36,7 @@ charts.
 | Mod | Description | Author | Needs |
 |---|---|---|---|
 | [Backstage Pass Chart Editor](https://github.com/Codewow/backstage-pass-chart-editor)<br>[download](https://github.com/Codewow/backstage-pass-chart-editor/releases/latest) | In-game chart editor for your own songs: guitar, bass, keys, drums and vocals against the real audio; merge duplicate copies; saves notes.chart / notes.mid. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
+| [Backstage Pass Quick Filters](https://github.com/Codewow/backstage-pass-quick-filters)<br>[download](https://github.com/Codewow/backstage-pass-quick-filters/releases/latest) | Filter chips on the Quickplay song list that update it at once: custom/downloaded, recently added, part, difficulty, played, favourites, charter, text, decade and length. | Codewow | Backstage Pass Mod Manager |
 | [Backstage Pass Venue Builder](https://github.com/Codewow/backstage-pass-venue-builder)<br>[download](https://github.com/Codewow/backstage-pass-venue-builder/releases/latest) | Build the venue show for your custom songs (F9): lighting, moods, camera cuts, spotlights and effects on a timeline, live during the song or from the menus. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
 
 ### Gameplay
@@ -43,6 +44,18 @@ charts.
 | Mod | Description | Author | Needs |
 |---|---|---|---|
 | [Backstage Pass Slow Practice](https://github.com/Codewow/backstage-pass-slow-practice)<br>[download](https://github.com/Codewow/backstage-pass-slow-practice/releases/latest) | Practice songs down to 10% speed (the game stops at 75%), in practice mode and the song speed slider. Below 75% songs are offline only: no scores, stats or progress. | Codewow | Backstage Pass Mod Manager |
+
+### Visual
+
+| Mod | Description | Author | Needs |
+|---|---|---|---|
+| [Backstage Pass Highway Focus](https://github.com/Codewow/backstage-pass-highway-focus)<br>[download](https://github.com/Codewow/backstage-pass-highway-focus/releases/latest) | Resize and move note highways on your own screen: make your own highway bigger and shrink online band members' highways. Visual only. | Codewow | Backstage Pass Mod Manager |
+
+### Game modes
+
+| Mod | Description | Author | Needs |
+|---|---|---|---|
+| [Backstage Pass World Tour](https://github.com/Codewow/backstage-pass-world-tour)<br>[download](https://github.com/Codewow/backstage-pass-world-tour/releases/latest) | A world-tour career mode for your custom songs: pick a home country on the map, choose your band's characters and play setlists city by city, with fans, money, a crew, a rival band and gig events. Offline only, with its own save. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
 <!-- mod-table:end -->
 
 ## Add your mod
