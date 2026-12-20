@@ -1,0 +1,30 @@
+name: Report a listed mod
+description: A listed mod breaks the listing requirements, is malicious, or is abandoned and broken.
+title: "[report] "
+labels: [report]
+body:
+  - type: input
+    id: mod
+    attributes:
+      label: Mod id or name
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Online cheating / affects leaderboards or other players
+        - Contains game files or copyrighted content
+        - Malicious, hidden or undeclared network behaviour
+        - Broken on the current game version and unmaintained
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you saw, with versions and links. For security problems, don't post exploit details publicly; say you have them and a maintainer will contact you.
+    validations:
+      required: true

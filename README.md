@@ -1,0 +1,66 @@
+# Backstage Pass Mods
+
+A community list of mods for the game, installed with the
+[Backstage Pass Mod Manager](https://github.com/Codewow/backstage-pass-mod-manager).
+
+**New here?**
+1. Install the mod manager: download `BackstagePass-Setup-<version>.zip` from
+   [its latest release](https://github.com/Codewow/backstage-pass-mod-manager/releases/latest), extract it and run
+   `Install.bat`.
+2. For each mod you want, download its `.zip` from the **download** link below and drop it, still zipped, into the
+   game's `Mods` folder.
+3. Start the game. Manage mods in game with **F10**, or from **Backstage** on the Home Screen.
+
+Mods listed here are made by their authors, not by this list. They meet the [listing requirements](CONTRIBUTING.md#requirements)
+when added, but nobody can promise a mod is bug-free. Only install mods you trust, and keep backups of your songs and
+charts.
+
+## Mods
+
+<!-- mod-table:begin -->
+### Core
+
+| Mod | Description | Author | Needs |
+|---|---|---|---|
+| [Backstage Pass Mod Manager](https://github.com/Codewow/backstage-pass-mod-manager)<br>[download](https://github.com/Codewow/backstage-pass-mod-manager/releases/latest) | Installs and manages Backstage mods: drop mod zips into the Mods folder, enable/disable, settings, updates, and the in-game Backstage menu. Install this first. | Codewow | - |
+
+### Songs
+
+| Mod | Description | Author | Needs |
+|---|---|---|---|
+| [Backstage Pass (song loader)](https://github.com/Codewow/backstage-pass)<br>[download](https://github.com/Codewow/backstage-pass/releases/latest) | Play your own Clone Hero-format songs: guitar, bass, drums, keys, vocals and generated gamepad charts, with album art, lip sync and venue light shows. Custom songs stay offline. | Codewow | Backstage Pass Mod Manager |
+
+### Tools
+
+| Mod | Description | Author | Needs |
+|---|---|---|---|
+| [Backstage Pass Chart Editor](https://github.com/Codewow/backstage-pass-chart-editor)<br>[download](https://github.com/Codewow/backstage-pass-chart-editor/releases/latest) | In-game chart editor for your own songs: guitar, bass, keys, drums and vocals against the real audio; merge duplicate copies; saves notes.chart / notes.mid. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
+<!-- mod-table:end -->
+
+## Add your mod
+
+Open a pull request that adds your mod to [`mods.json`](mods.json). See **[CONTRIBUTING.md](CONTRIBUTING.md)** for the
+steps and the requirements. New to modding? Start with the
+[modding guide](https://github.com/Codewow/backstage-pass-mod-manager/blob/main/docs/modding-guide.md) and its
+example mod.
+
+## Report a problem with a listed mod
+
+- Bugs in a mod go to that mod's own repository.
+- Report a listed mod here, with a [report issue](../../issues/new?template=report-mod.yml), if it:
+  - breaks the requirements (for example cheats online or bundles game files);
+  - is malicious;
+  - is abandoned and broken.
+
+## For tools
+
+[`mods.json`](mods.json) is the machine-readable list. Its format is described by
+[`schema/mods.schema.json`](schema/mods.schema.json), and `format` changes only when it would break readers.
+
+Raw URL: `https://raw.githubusercontent.com/Codewow/backstage-pass-mods/main/mods.json`
+
+## License
+
+The list, schema and tools are MIT licensed (see `LICENSE`). Each mod has its own license.
+
+Unofficial community project, not affiliated with or endorsed by the game's developers or publishers.

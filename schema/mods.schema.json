@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Codewow/backstage-pass-mods/schema/mods.schema.json",
+  "title": "Backstage Pass mod list",
+  "type": "object",
+  "required": ["format", "mods"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": 1 },
+    "mods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "author", "category", "description", "repo", "license", "requires"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$",
+            "description": "Same as the id in the mod's backstage-mod.json, e.g. yourname.coolmod"
+          },
+          "name": { "type": "string", "minLength": 3, "maxLength": 60 },
+          "author": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "category": { "enum": ["core", "songs", "tools", "gameplay", "visual", "modes", "other"] },
+          "description": { "type": "string", "minLength": 20, "maxLength": 300 },
+          "repo": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$",
+            "description": "Public GitHub repository owner/name with releases"
+          },
+          "license": { "type": "string", "description": "SPDX identifier, e.g. MIT, GPL-3.0-only" },
+          "requires": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+          "tags": { "type": "array", "items": { "type": "string", "maxLength": 24 }, "maxItems": 8, "uniqueItems": true },
+          "install": { "enum": ["mod", "setup"], "default": "mod", "description": "mod = zip goes into the Mods folder; setup = has its own installer" },
+          "status": { "enum": ["active", "unmaintained", "delisted"], "default": "active" }
+        }
+      }
+    }
+  }
+}

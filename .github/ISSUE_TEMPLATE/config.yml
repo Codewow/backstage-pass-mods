@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Submit a mod
+    url: https://github.com/Codewow/backstage-pass-mods/blob/main/CONTRIBUTING.md
+    about: Mods are added by pull request; the steps are in CONTRIBUTING.md.
+  - name: A bug in a mod
+    url: https://github.com/Codewow/backstage-pass-mods#mods
+    about: Please report bugs on the mod's own repository (linked in the list).
