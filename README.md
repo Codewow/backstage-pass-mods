@@ -37,6 +37,12 @@ charts.
 |---|---|---|---|
 | [Backstage Pass Chart Editor](https://github.com/Codewow/backstage-pass-chart-editor)<br>[download](https://github.com/Codewow/backstage-pass-chart-editor/releases/latest) | In-game chart editor for your own songs: guitar, bass, keys, drums and vocals against the real audio; merge duplicate copies; saves notes.chart / notes.mid. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
 | [Backstage Pass Venue Builder](https://github.com/Codewow/backstage-pass-venue-builder)<br>[download](https://github.com/Codewow/backstage-pass-venue-builder/releases/latest) | Build the venue show for your custom songs (F9): lighting, moods, camera cuts, spotlights and effects on a timeline, live during the song or from the menus. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
+
+### Gameplay
+
+| Mod | Description | Author | Needs |
+|---|---|---|---|
+| [Backstage Pass Slow Practice](https://github.com/Codewow/backstage-pass-slow-practice)<br>[download](https://github.com/Codewow/backstage-pass-slow-practice/releases/latest) | Practice songs down to 10% speed (the game stops at 75%), in practice mode and the song speed slider. Below 75% songs are offline only: no scores, stats or progress. | Codewow | Backstage Pass Mod Manager |
 <!-- mod-table:end -->
 
 ## Add your mod

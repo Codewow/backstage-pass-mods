@@ -56,6 +56,17 @@
       "license": "MIT",
       "requires": ["backstagepass.modmanager", "backstagepass.songloader"],
       "tags": ["venue", "lighting", "camera", "editor"]
+    },
+    {
+      "id": "backstagepass.slowpractice",
+      "name": "Backstage Pass Slow Practice",
+      "author": "Codewow",
+      "category": "gameplay",
+      "description": "Practice songs down to 10% speed (the game stops at 75%), in practice mode and the song speed slider. Below 75% songs are offline only: no scores, stats or progress.",
+      "repo": "Codewow/backstage-pass-slow-practice",
+      "license": "MIT",
+      "requires": ["backstagepass.modmanager"],
+      "tags": ["practice", "speed", "training"]
     }
   ]
 }
