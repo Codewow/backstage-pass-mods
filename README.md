@@ -36,6 +36,7 @@ charts.
 | Mod | Description | Author | Needs |
 |---|---|---|---|
 | [Backstage Pass Chart Editor](https://github.com/Codewow/backstage-pass-chart-editor)<br>[download](https://github.com/Codewow/backstage-pass-chart-editor/releases/latest) | In-game chart editor for your own songs: guitar, bass, keys, drums and vocals against the real audio; merge duplicate copies; saves notes.chart / notes.mid. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
+| [Backstage Pass Venue Builder](https://github.com/Codewow/backstage-pass-venue-builder)<br>[download](https://github.com/Codewow/backstage-pass-venue-builder/releases/latest) | Build the venue show for your custom songs (F9): lighting, moods, camera cuts, spotlights and effects on a timeline, live during the song or from the menus. | Codewow | Backstage Pass Mod Manager, Backstage Pass (song loader) |
 <!-- mod-table:end -->
 
 ## Add your mod

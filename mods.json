@@ -45,6 +45,17 @@
       "license": "MIT",
       "requires": ["backstagepass.modmanager", "backstagepass.songloader"],
       "tags": ["charting", "editor", "vocals"]
+    },
+    {
+      "id": "backstagepass.venuebuilder",
+      "name": "Backstage Pass Venue Builder",
+      "author": "Codewow",
+      "category": "tools",
+      "description": "Build the venue show for your custom songs (F9): lighting, moods, camera cuts, spotlights and effects on a timeline, live during the song or from the menus.",
+      "repo": "Codewow/backstage-pass-venue-builder",
+      "license": "MIT",
+      "requires": ["backstagepass.modmanager", "backstagepass.songloader"],
+      "tags": ["venue", "lighting", "camera", "editor"]
     }
   ]
 }
